@@ -1,0 +1,32 @@
+.NewArrivals{
+    height:80vh;
+    width: 325px;
+    text-align: left;
+}
+.NewArrivals img{
+    height: 60vh;
+    width: 100%;
+    cursor: pointer;
+}
+.NewArrivals button{
+    border: 2px solid black;
+    font-size: 14px;
+    padding: 5px 22px;
+    outline: none;
+    border: 1px solid;
+    margin-top: 15px;
+    cursor: pointer;
+}
+.NewArrivals p{
+    font-size:15px;
+    font-weight: 500;
+    font-family: "Cormorant", serif;
+    line-height:2;
+    padding-right: 15px;
+    margin-top: 10px;
+}
+.NewArrivals span{
+    font-weight:600;
+    font-family: "Open Sans", sans-serif;
+    font-size: 18px;
+}

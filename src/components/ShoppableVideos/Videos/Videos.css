@@ -1,0 +1,7 @@
+.Videos{
+    height: 85vh;
+    margin-top: 30px;
+}
+.Videos video{
+    height: 75vh;
+}

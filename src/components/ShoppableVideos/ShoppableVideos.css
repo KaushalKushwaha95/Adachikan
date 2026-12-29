@@ -1,0 +1,15 @@
+.ShoppableVideos{
+    text-align: center;
+    margin-top:90px;
+}
+.ShoppableVideos h1{
+    font-size: 45px;
+    font-weight: 400;
+    font-family: "Playfair", serif;
+    color: #B4872A;
+}
+.videoflex{
+    display: flex;
+    margin: 0px 15vh;
+    justify-content: space-between;
+}

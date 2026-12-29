@@ -1,0 +1,105 @@
+.shopimgsize{
+    display: flex;
+    align-items:end;
+    gap: 10px;
+    position: relative;
+}
+.shopimgsize::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 52vh;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.5),
+    rgba(0, 0, 0, 0.0),
+    transparent
+  );
+  z-index: 0;
+}
+.fullSize{
+    width:280px;
+    height:380px;
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+.fullSize img{
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    
+}
+.halfSize{
+    width: 280px;
+    height: 270px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+.halfSize img{
+    width: 100%;
+    height: 100%;
+    cursor: pointer;
+    
+    
+}
+.fullSize ul{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: absolute;
+    bottom: 20px;
+    padding:0px 15px;
+    width:90%;
+    z-index: 100;
+}
+.fullSize ul li{
+    display: flex;
+    list-style: none;
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Playfair", serif;
+    
+}
+.fullSize ul li i{
+    background-color: white;
+    padding: 12px;
+    border-radius: 40px;
+    color: black;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgb(96, 95, 95);
+    
+}
+.halfSize ul{
+    display: flex;
+    position: absolute;
+    bottom:20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;;
+    padding: 0px 15px;
+    width:90%;
+    z-index: 100;
+}
+.halfSize ul li{
+    display: flex;
+    list-style: none;
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+    font-family: "Playfair", serif;
+}
+.halfSize ul li i{
+    background-color: white;
+    padding: 12px;
+    border-radius: 40px;
+    color: black;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgb(96, 95, 95);
+}

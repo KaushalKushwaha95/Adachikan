@@ -1,0 +1,21 @@
+.Women-section{
+    margin: 45px 0px 0px;
+    padding: 10px;
+    text-align: center;
+}
+.Women-section p{
+    font-size: 14px;
+    font-weight: 400;
+}
+.Women-section h1{
+    font-size:40px;
+    font-family: "Playfair", serif;
+    color: #B4872A;
+    font-weight: 400;
+}
+.ShopByCotegory{
+    display: flex;
+    gap: 10px;
+    overflow: scroll;
+    overflow-y: hidden;
+}
